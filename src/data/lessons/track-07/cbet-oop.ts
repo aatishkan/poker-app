@@ -1,0 +1,195 @@
+import type { Lesson } from '../../../types'
+
+export const lessonCbetOop: Lesson = {
+  id: 'lesson-07-05-cbet-oop',
+  trackId: 'track-07',
+  title: 'C-Betting Out of Position',
+  estimatedMinutes: 11,
+  conceptTags: ['cbet', 'position'],
+  prerequisiteLessonIds: ['lesson-05-05-cbet-strategy'],
+  content: {
+    blocks: [
+      {
+        type: 'text',
+        body: 'You\'ve opened from early position, someone called from the button, and now you\'re staring at a flop with no idea what they\'ll do next. This is the fundamental challenge of **c-betting out of position (OOP)**: you act first on every postflop street, surrendering information before you can gather it. When you c-bet IP, you know what your opponent did before you bet — they checked. OOP, you have no such luxury. You must decide whether to bet or check before your opponent has revealed anything about their hand.',
+      },
+      {
+        type: 'text',
+        body: 'The informational disadvantage shapes everything about OOP c-betting. When you bet the flop OOP, you\'re announcing your intentions without knowing whether your opponent holds a strong hand, a draw, or nothing. If they have nothing, great — they fold. But if they hold a set, top pair, or a draw with good equity, your c-bet simply builds the pot for them, and you\'ll have to navigate a large pot without position on the turn and river. This asymmetry means **OOP c-bets must be more selective and more purposeful than IP c-bets.** You cannot c-bet at the same frequency OOP as IP and expect similar results.',
+      },
+      {
+        type: 'callout',
+        variant: 'rule',
+        title: 'Boards that favor OOP c-bets',
+        body: 'C-bet OOP aggressively on boards that **match the OOP player\'s range**, not the caller\'s range. Specifically: **Ace-high dry boards** (A♠K♦3♣) — the preflop raiser from UTG, HJ, or CO holds more ace combinations than the IP caller. **High-card boards with no draws** — favorable for early-position opening ranges that contain AK, KQ, AQ, QQ+. **Boards that are bad for calling ranges** — if the IP caller is on the button calling wide, they can\'t have as many AK-type hands as a UTG raiser. When the board fits your range better than theirs, c-bet with authority.',
+      },
+      {
+        type: 'text',
+        body: '**Sizing matters enormously OOP.** Unlike IP, where you can use larger c-bets freely because position protects you on future streets, OOP c-bets should generally use **smaller to medium sizes** on most boards. A small size (25–33% of pot) achieves several things: it charges draws a small price (or forces incorrect calls), builds value from thin made hands, and keeps the pot manageable if raised or called. A large OOP c-bet into a caller who has position creates a bloated pot where you\'ll face difficult decisions on every remaining street with no informational advantage. Small bets when your range advantage is moderate; larger bets (60–75% pot) only when you have clear range advantage on a board that strongly favors your holdings.',
+      },
+      {
+        type: 'text',
+        body: 'The alternative to c-betting OOP is **checking with a plan**. This isn\'t passive — it\'s strategic. When you check the flop OOP, you accomplish three things: you see how your opponent reacts (do they bet? Check?), you keep the pot small with your marginal hands, and you preserve your ability to check-raise. The check-raise OOP is one of the strongest plays in poker: you check, they bet, and you re-raise, trapping them with their aggressive bet. This play extracts more chips from strong hands than simply donk-betting, and it keeps your checking range dangerous.',
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: 'The OOP check-call / check-raise / check-fold decision tree',
+        body: 'When you check OOP and your opponent bets, you have three options. **Check-call:** Flat calls are appropriate with medium-strength made hands, draws with good pot odds, and hands you want to keep villain\'s betting range wide with. **Check-raise:** Deploy with your strongest hands (sets, two pair, top pair on dry boards) to build the pot, and with semi-bluffs (strong draws that also have fold equity). **Check-fold:** Weak hands with no equity and no reasonable story — just release them. The key: never check with the intention of folding to any bet. If you check OOP, have a plan for when they bet.',
+      },
+      {
+        type: 'text',
+        body: 'When you do c-bet OOP, **polarization** is your friend. On boards where you hold a range advantage, bet with your strongest hands for value and with your best bluffs — hands that have some equity backup (backdoor draws, blockers) or that make poor check-call hands. Middle pair and weak top pair OOP are often better as check-calls: they have showdown value that\'s too fragile to bet and hope to get three streets out of, but too strong to fold if bet. By polarizing — betting your strong value hands and selected bluffs, checking the medium range — you make yourself harder to exploit.',
+      },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'Dry ace-high board: a c-bet OOP that works',
+        body: 'UTG raises 2.5bb, BTN calls. Flop: A♠Q♦3♣. UTG checks or bets — which? **Bet.** A♠Q♦3♣ is a board that hits UTG\'s opening range hard: UTG opens AK, AQ, AJ, AT, AA, QQ, and many more hands that connect with aces and queens. BTN\'s calling range is wide but lacks the same density of ace combinations. UTG has clear range advantage here. A c-bet of 3bb (50% pot) builds value from KQ, KJ, J-T (draws), and any pairs in BTN\'s range, while their weaker ace combos may call and be dominated. This is a high-confidence OOP c-bet spot.',
+      },
+      {
+        type: 'text',
+        body: 'Low connected boards reverse the dynamic completely. On 7♣6♦5♠, BTN\'s wide calling range — full of suited connectors, gappers, and small pairs — now has strong range advantage. Your UTG opening range, composed heavily of high-card holdings and big pairs, has largely missed this board. C-betting here OOP with a high-card hand is a bluff into a range that connects. Better to check, see the turn, and consider a delayed c-bet if a high card arrives. **The first question before c-betting OOP is always: does this board favor my range or my opponent\'s range?**',
+      },
+      {
+        type: 'text',
+        body: 'Finally, **your position relative to the original raise matters.** If you open from the SB (small blind) and BB calls, you\'re OOP against a player who defends from a position of slight range disadvantage — they called with a wide range, but you have positional advantage... wait, no. You have range advantage as the raiser but positional disadvantage throughout the hand. SB vs. BB is the most OOP situation in poker: you\'re in the worst seat postflop against the second-worst seat. C-bet smaller, check more, and be very selective about which hands you want to build the pot with from this position.',
+      },
+      {
+        type: 'list',
+        ordered: false,
+        items: [
+          'OOP c-bets require more selectivity than IP c-bets because you act blind — without knowing your opponent\'s action. High-frequency OOP c-bets build large pots in spots where you have no informational advantage on future streets.',
+          'Before c-betting OOP, ask: "Does this board favor my range or theirs?" Ace-high dry boards favor early-position openers. Low connected boards favor wide-range callers. Range advantage compensates for positional disadvantage.',
+          '**Smaller sizing OOP** (25–33%) on most boards keeps the pot manageable and avoids building a large pot where you\'ll face difficult decisions without position. Use larger sizing (60–75%) only when you have clear range advantage.',
+          'Checking OOP with a plan is not passive — it is strategic. Check-raise with strong hands and semi-bluffs. Check-call with medium hands. Check-fold weak hands with no equity. Never check without a plan for the response.',
+          'SB vs. BB is the worst postflop configuration in poker: you have range advantage but are out of position against every street. C-bet sparingly from SB, size smaller, and check more marginal holdings.',
+        ],
+      },
+    ],
+  },
+  drills: [
+    {
+      id: 'drill-07-05-01',
+      conceptTags: ['cbet', 'position'],
+      difficulty: 'beginner',
+      street: 'flop',
+      potType: 'srp',
+      heroPosition: 'SB',
+      heroHand: [
+        { rank: 'A', suit: 'hearts' },
+        { rank: 'K', suit: 'diamonds' },
+      ],
+      stackDepthBB: 97,
+      potSizeBB: 6,
+      boardCards: [
+        { rank: 'A', suit: 'clubs' },
+        { rank: '7', suit: 'spades' },
+        { rank: '3', suit: 'diamonds' },
+      ],
+      actionHistory: 'UTG folds, HJ folds, CO folds, BTN folds, SB raises 3bb, BB calls. Flop: A♣ 7♠ 3♦. Action on SB.',
+      options: [
+        { id: 'a', label: 'Bet 3bb (half pot c-bet OOP)' },
+        { id: 'b', label: 'Check' },
+        { id: 'c', label: 'Bet 5bb (large c-bet)' },
+      ],
+      correctOptionId: 'a',
+      acceptableOptionIds: [],
+      explanation: 'A♣7♠3♦ is a dry ace-high board and AK flopped top two pair — one of the best holdings in SB\'s range. This board strongly favors SB\'s raising range (SB raises with AK, AQ, AJ, AA, and many more ace combinations). Even though hero is OOP, this is a high-confidence c-bet spot: you have a strong hand on a board your range dominates. A half-pot bet (3bb into 6bb) builds value from all the hands BB might defend: KQ, QJ, JT (draws), pocket pairs (66, 55, 44), and worse aces. The sizing is kept modest because you\'re OOP — you don\'t want an inflated pot against an unknown hand, but you absolutely want value from this strong holding.',
+    },
+    {
+      id: 'drill-07-05-02',
+      conceptTags: ['cbet', 'position'],
+      difficulty: 'intermediate',
+      street: 'flop',
+      potType: 'srp',
+      heroPosition: 'UTG',
+      heroHand: [
+        { rank: 'K', suit: 'spades' },
+        { rank: 'Q', suit: 'clubs' },
+      ],
+      stackDepthBB: 97,
+      potSizeBB: 6,
+      boardCards: [
+        { rank: '7', suit: 'hearts' },
+        { rank: '6', suit: 'clubs' },
+        { rank: '4', suit: 'spades' },
+      ],
+      actionHistory: 'UTG raises 2.5bb, HJ folds, CO folds, BTN calls, SB folds, BB folds. Flop: 7♥ 6♣ 4♠. Action on UTG.',
+      options: [
+        { id: 'a', label: 'Bet 3bb (half pot c-bet OOP)' },
+        { id: 'b', label: 'Check' },
+        { id: 'c', label: 'Bet 5bb (large c-bet)' },
+      ],
+      correctOptionId: 'b',
+      acceptableOptionIds: [],
+      explanation: 'Check OOP here. 7-6-4 is a board that heavily favors BTN\'s wide calling range: suited connectors (65s, 87s, 75s, 54s), small pairs (44, 55, 66, 77), and various combinations all connect strongly with this board. UTG\'s opening range — AK, AQ, KQ, QQ+, JJ, TT — largely misses this texture. KQ has only two overcards with no draws. C-betting OOP with air into a board that connects with the caller\'s range is exactly the wrong spot. Check, observe BTN\'s action, and if a high card (K, Q, A, J) arrives on the turn, you can consider a delayed c-bet. For now, protect your chips and gather information.',
+    },
+    {
+      id: 'drill-07-05-03',
+      conceptTags: ['cbet', 'position'],
+      difficulty: 'intermediate',
+      street: 'flop',
+      potType: 'srp',
+      heroPosition: 'HJ',
+      heroHand: [
+        { rank: 'Q', suit: 'hearts' },
+        { rank: 'Q', suit: 'diamonds' },
+      ],
+      stackDepthBB: 97,
+      potSizeBB: 6,
+      boardCards: [
+        { rank: 'K', suit: 'clubs' },
+        { rank: '9', suit: 'hearts' },
+        { rank: '4', suit: 'diamonds' },
+      ],
+      actionHistory: 'UTG folds, HJ raises 2.5bb, CO folds, BTN calls, SB folds, BB folds. Flop: K♣ 9♥ 4♦. Action on HJ.',
+      options: [
+        { id: 'a', label: 'Bet 3bb (c-bet OOP)' },
+        { id: 'b', label: 'Check (check-call or check-raise plan)' },
+        { id: 'c', label: 'Bet 5bb' },
+      ],
+      correctOptionId: 'a',
+      acceptableOptionIds: ['b'],
+      explanation: 'QQ on K♣9♥4♦ is a genuine dilemma OOP. C-betting is the slight edge: QQ is an overpair (second-best pair on this board) and has real value against BTN\'s wide range (all pocket pairs below king, 9x hands, Tx, AJ, etc.). A modest c-bet of 3bb builds value and tests BTN\'s holdings. The risk OOP is if BTN has a king — they call and you face an uncomfortable turn. Checking is also reasonable: you see BTN\'s action for free, keeping the pot manageable. If BTN checks back, a free turn card might pair the board or give you information. Either play is defensible — the key is having a plan for the turn before you act.',
+    },
+  ],
+  quiz: [
+    {
+      id: 'quiz-07-05-01',
+      question: 'Why is c-betting OOP at the same frequency as c-betting IP a strategic mistake?',
+      options: [
+        { id: 'a', label: 'Position has no effect on c-betting frequency — frequency should be based on hand strength only' },
+        { id: 'b', label: 'OOP, you must act before your opponent on every street with no information about their hand, so high-frequency c-bets build large pots in difficult spots' },
+        { id: 'c', label: 'OOP c-bets always get raised, making them unprofitable' },
+        { id: 'd', label: 'Regulars exploit OOP c-bets by calling too wide — this only applies to advanced players' },
+      ],
+      correctOptionId: 'b',
+      explanation: 'Position provides information. When you c-bet IP, your opponent checked first — you know something. OOP, you bet blind. High-frequency OOP c-bets build large pots with many hands that have poor equity when called or raised, and you then face multiple streets of difficult decisions without position to protect you. The result is bloated pots with marginal holdings where every decision is a guess. OOP c-bets should be selective, reserved for boards where you have clear range advantage.',
+    },
+    {
+      id: 'quiz-07-05-02',
+      question: 'You open from UTG and BTN calls. The flop comes A♠ K♦ 3♣ — a dry, high-card board. Why is this generally a good spot to c-bet OOP despite the positional disadvantage?',
+      options: [
+        { id: 'a', label: 'Because dry boards are always good for c-bets regardless of position' },
+        { id: 'b', label: 'Because UTG\'s opening range contains a high density of ace and king combinations — the range advantage outweighs the positional disadvantage' },
+        { id: 'c', label: 'Because BTN will always fold to a bet on ace-high boards' },
+        { id: 'd', label: 'Because the three doesn\'t connect with any range, making the board neutral' },
+      ],
+      correctOptionId: 'b',
+      explanation: 'Range advantage can compensate for positional disadvantage on the right boards. UTG opens AK, AQ, AJ, AT, AA, KK, QQ — hands that connect strongly with A-K-3. BTN\'s wide calling range has ace combinations too, but proportionally far fewer. On a board where the OOP player\'s range is stronger than the IP player\'s range, a c-bet is justified. The range advantage creates folding equity and extract value from the many weaker hands in BTN\'s wide calling range.',
+    },
+    {
+      id: 'quiz-07-05-03',
+      question: 'What is the primary purpose of checking OOP with a medium-strength hand instead of betting?',
+      options: [
+        { id: 'a', label: 'To induce bluffs from the opponent so you can check-raise' },
+        { id: 'b', label: 'To gain information about your opponent\'s range before committing more chips, and to keep the pot manageable when your hand isn\'t strong enough for three-street betting' },
+        { id: 'c', label: 'Medium hands should always be checked OOP because they never have enough equity to bet' },
+        { id: 'd', label: 'Checking always improves pot odds on future streets' },
+      ],
+      correctOptionId: 'b',
+      explanation: 'Checking OOP with medium hands accomplishes two things: information gathering and pot control. You see your opponent\'s action — if they bet, you learn their range contains hands willing to bet; if they check, their range is capped or weak. This information improves every subsequent decision. You also keep the pot small with a hand that doesn\'t want to play a large pot (middle pair, weak top pair, marginal draws). Betting OOP with medium strength and then facing raises or multiple calls creates expensive spots where your hand rarely has the equity to justify the investment.',
+    },
+  ],
+}

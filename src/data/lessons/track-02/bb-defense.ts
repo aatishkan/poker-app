@@ -1,0 +1,137 @@
+import type { Lesson } from '../../../types'
+
+export const lessonBBDefense: Lesson = {
+  id: 'lesson-02-05-bb-defense',
+  trackId: 'track-02',
+  title: 'Big Blind Defense',
+  estimatedMinutes: 10,
+  conceptTags: ['bb-defense', 'position', 'preflop-fundamentals'],
+  prerequisiteLessonIds: ['lesson-02-04-opening-ranges'],
+  content: {
+    blocks: [
+      {
+        type: 'text',
+        body: 'The BTN raises. SB folds. Now it is your turn in the BB. You look at your cards: 8♥6♣. Nothing special. The instinct is to fold — it is a small hand, and the BTN just raised. But wait. You already have 1bb in the pot. The raise is to 2.5bb. The pot is 4bb total (your 1bb + SB\'s folded 0.5bb + BTN\'s 2.5bb). You need to call 1.5bb to win that 4bb. Those are pot odds of better than 2.5-to-1. Every other seat at the table would need to call 2.5bb from zero. You are calling only 1.5bb because you already invested. That discount — the single mechanical advantage of the Big Blind — is what BB defense is all about.',
+      },
+      {
+        type: 'text',
+        body: 'The math matters. When the BTN opens to 2.5bb and it folds to you in the BB: the pot is 4bb, you call 1.5bb, and the total pot becomes 5.5bb. Your call costs 1.5bb to win a pot worth 5.5bb — you are getting roughly 3.7-to-1 odds. No other seat at the table gets this treatment. The SB, who folded, paid 0.5bb for nothing. You are getting an automatic discount on your call, which justifies defending a much wider range than you would from any other position facing the same raise.',
+      },
+      {
+        type: 'callout',
+        variant: 'rule',
+        title: 'How wide to defend depends on who raised',
+        body: 'Against a BTN open (the widest opening range), defend very wide — roughly 40–50% of hands between calls and 3-bets. Against a UTG open (the tightest range), defend much tighter. UTG holds only strong hands; your 86o or Q4o will often be dominated by the hands UTG plays with. The general rule: **defend wider against late-position opens (BTN, CO), tighter against early-position opens (UTG, HJ).**',
+      },
+      {
+        type: 'text',
+        body: 'BB defense is not just calling. **3-betting from the BB** is a critical part of a complete strategy. When you 3-bet, you win the pot immediately when the opener folds (often), you build a big pot when you have a premium hand, and you make it unprofitable for the opener to steal against you cheaply. Without 3-bets, the BTN can raise your BB every single time you sit down and profitably take your money — because you can only call. 3-bet with your premium hands for value (AA, KK, QQ, AK) and add some well-chosen 3-bet bluffs (A5s, A4s, low suited aces) to keep your range unpredictable.',
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: 'Why A5s and A4s make great BB 3-bet bluffs',
+        body: 'Suited low aces are excellent 3-bet bluffs from the BB for two reasons. First, they have **blocker value** — holding an ace removes AA and AK combinations from your opponent\'s range, making your bluff more likely to succeed. Second, when called, A5s has reasonable equity: the flush draw and the nut flush potential give you ways to win even when the bluff does not fold them out. These are not random 3-bets; they are calibrated bluffs with backup equity.',
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: 'The over-defending trap — pot odds do not justify all calls',
+        body: 'Pot odds justify calling only when your hand has enough playability to navigate three streets out of position. Q4o against a UTG open looks like a price to pay — the odds seem decent — but UTG holds AQ, KQ, QJ, and other hands that dominate your kicker. When you flop a queen with Q4, you frequently face a better queen. When you do not flop a queen, you have nothing. Hands need two qualities for successful BB defense: **price (pot odds)** and **playability (ability to realize equity postflop)**. Q4o against UTG lacks the second quality entirely.',
+      },
+      {
+        type: 'text',
+        body: 'What happens when multiple players call the open before it reaches you? If UTG raises and CO calls, you now face a multiway pot from the BB. Your pot odds are even better — more money in the pot, same call size. But your required hand quality increases: two opponents with ranges that include strong cards means your marginal one-pair hands lose value. In multiway pots, hands that make the nuts (suited connectors making straights and flushes, small pairs making sets) gain value because those hands can beat both opponents simultaneously. Hands that make top pair with a weak kicker lose value because at least one of the two opponents likely has you beat.',
+      },
+      {
+        type: 'text',
+        body: 'The honest reality about the BB: you will lose money from this seat over the long run, and that is expected. The blinds are forced payments that cannot be fully recovered no matter how well you play. The goal from the BB is not to profit — it is to **minimize losses** by not over-folding and not over-calling. Fold clearly unprofitable hands (Q4o against UTG), call with hands that have real playability (86s against BTN), and 3-bet with hands that have genuine value or strong bluff characteristics (QQ+ and A5s). Do that consistently and you will leak far less from this difficult seat.',
+      },
+      {
+        type: 'list',
+        ordered: false,
+        items: [
+          'The BB discount (already having 1bb invested) justifies defending a **wider range** than any other position. You call less per hand than anyone else facing the same raise.',
+          '**Defend wider against BTN/CO opens** (wide ranges) and **tighter against UTG/HJ opens** (strong, narrow ranges that dominate marginal hands).',
+          '**3-bet from the BB** with premium hands (value) and suited low aces (bluff) to prevent opponents from stealing your blind profitably every orbit.',
+          'Pot odds require both **price** and **playability**. A cheap call with Q4o against UTG has price but not playability — the hand cannot navigate three streets against a UTG range.',
+          'The BB is structurally a losing seat. Your goal is **to minimize losses**, not to profit. Defend correctly, 3-bet in the right spots, and accept some inevitable losses.',
+        ],
+      },
+    ],
+  },
+  drills: [
+    {
+      id: 'drill-02-05-01',
+      conceptTags: ['bb-defense', 'preflop-fundamentals'],
+      difficulty: 'beginner',
+      street: 'preflop',
+      potType: 'srp',
+      heroPosition: 'BB',
+      heroHand: [
+        { rank: '8', suit: 'hearts' },
+        { rank: '6', suit: 'hearts' },
+      ],
+      stackDepthBB: 99,
+      potSizeBB: 1.5,
+      boardCards: [],
+      actionHistory: 'UTG folds, HJ folds, CO folds, BTN raises 2.5bb, SB folds. Action on BB.',
+      options: [
+        { id: 'a', label: 'Call' },
+        { id: 'b', label: 'Fold' },
+        { id: 'c', label: '3-bet to 9bb' },
+      ],
+      correctOptionId: 'a',
+      acceptableOptionIds: [],
+      explanation: '8♥6♥ is a clear call from the BB against a BTN open. You are getting roughly 3.7-to-1 odds (calling 1.5bb into a 5.5bb pot), BTN has the widest opening range at the table, and 86s has excellent playability — it makes disguised straights and flushes, and can make strong two-pair hands. The BB discount plus the playability of suited connectors makes this a profitable call. Folding leaves value on the table; 3-betting with 86s is an advanced play used sometimes, but calling is the clean standard choice.',
+    },
+    {
+      id: 'drill-02-05-02',
+      conceptTags: ['bb-defense', 'preflop-fundamentals'],
+      difficulty: 'beginner',
+      street: 'preflop',
+      potType: 'srp',
+      heroPosition: 'BB',
+      heroHand: [
+        { rank: 'Q', suit: 'spades' },
+        { rank: '4', suit: 'diamonds' },
+      ],
+      stackDepthBB: 99,
+      potSizeBB: 1.5,
+      boardCards: [],
+      actionHistory: 'UTG raises 2.5bb, HJ folds, CO folds, BTN folds, SB folds. Action on BB.',
+      options: [
+        { id: 'a', label: 'Call — pot odds are good enough' },
+        { id: 'b', label: 'Fold' },
+        { id: 'c', label: '3-bet to 9bb' },
+      ],
+      correctOptionId: 'b',
+      acceptableOptionIds: [],
+      explanation: 'Q4o is a fold against a UTG open despite the BB discount. UTG holds the tightest range — AK, AQ, KQ, QJ, QT are all in their range. When you flop a queen with Q4, your kicker (the 4) will frequently be dominated by a better queen. When you miss entirely, you have a hand with no value on three streets out of position. The pot odds are real, but this hand lacks the playability to realize them against a strong UTG range. Fold and wait for a hand with genuine playability.',
+    },
+    {
+      id: 'drill-02-05-03',
+      conceptTags: ['bb-defense', 'preflop-fundamentals'],
+      difficulty: 'intermediate',
+      street: 'preflop',
+      potType: '3bet',
+      heroPosition: 'BB',
+      heroHand: [
+        { rank: 'A', suit: 'clubs' },
+        { rank: 'A', suit: 'spades' },
+      ],
+      stackDepthBB: 99,
+      potSizeBB: 1.5,
+      boardCards: [],
+      actionHistory: 'UTG folds, HJ folds, CO raises 2.5bb, BTN folds, SB folds. Action on BB.',
+      options: [
+        { id: 'a', label: 'Call — slowplay Aces, let CO build the pot' },
+        { id: 'b', label: '3-bet to 9bb' },
+        { id: 'c', label: '3-bet to 12bb (larger sizing)' },
+      ],
+      correctOptionId: 'b',
+      acceptableOptionIds: ['c'],
+      explanation: 'AA from the BB facing a CO open must be 3-bet. Calling slowplay from out of position is a mistake: CO will see a cheap flop, any opponent with 44-99 can flop a set against you, and you have no control over the pot size. By 3-betting to 9bb (approximately 3× CO\'s raise), you either win the pot immediately when CO folds or build a large pot with the best hand in poker when they call. If CO 4-bets, re-shove without hesitation. Calling with AA preflop from OOP is one of the more costly mistakes in beginner poker.',
+    },
+  ],
+}

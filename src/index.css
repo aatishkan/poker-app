@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/* ─── Casino felt color theme ────────────────────────────────────────────────
+   Remap Tailwind's gray scale to deep green felt tones.
+   Remap yellow to casino gold so all existing text-yellow-* / bg-yellow-*
+   classes become gold automatically.
+   ─────────────────────────────────────────────────────────────────────────── */
+@theme {
+  /* Gray → casino felt green (medium-bright, like a real poker table) */
+  --color-gray-50:  #eef6f0;
+  --color-gray-100: #d9e9de;
+  --color-gray-200: #b3d0bb;
+  --color-gray-300: #85b09a;
+  --color-gray-400: #5f9178;
+  --color-gray-500: #4a7a62;
+  --color-gray-600: #3b6650;
+  --color-gray-700: #2e5340;
+  --color-gray-800: #234030;
+  --color-gray-900: #1a3225;
+  --color-gray-950: #132619;
+
+  /* Yellow → casino gold */
+  --color-yellow-50:  #fdf8ec;
+  --color-yellow-100: #faf0d2;
+  --color-yellow-200: #f4dfa0;
+  --color-yellow-300: #ecc96b;
+  --color-yellow-400: #c9a84c;
+  --color-yellow-500: #b8952a;
+  --color-yellow-600: #9a7a1e;
+  --color-yellow-700: #7a6018;
+  --color-yellow-800: #5a4612;
+  --color-yellow-900: #3a2d0d;
+  --color-yellow-950: #1e1706;
+
+  /* Amber → muted gold (keep for intermediate difficulty chips) */
+  --color-amber-400: #c9a84c;
+  --color-amber-500: #b8952a;
+}
+
+@layer base {
+  :root {
+    --felt-green: #1a3225;
+    --felt-green-mid: #234030;
+    --felt-green-light: #3b6650;
+    --felt-border: #2e5340;
+    --gold: #c9a84c;
+    --gold-light: #e8c97e;
+    --card-red: #dc2626;
+    --card-black: #1a1a2e;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-gray-950 text-gray-100 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-600 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-500;
+  }
+}
+
+@layer utilities {
+  .felt-bg {
+    background-color: var(--felt-green);
+  }
+  .text-gold {
+    color: var(--gold);
+  }
+  .border-gold {
+    border-color: var(--gold);
+  }
+}

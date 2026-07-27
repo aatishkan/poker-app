@@ -1,0 +1,193 @@
+import type { Lesson } from '../../../types'
+
+export const lessonEquityRealization: Lesson = {
+  id: 'lesson-03-03-equity-realization',
+  trackId: 'track-03',
+  title: 'Equity vs Equity Realization',
+  estimatedMinutes: 10,
+  conceptTags: ['equity', 'fundamentals'],
+  prerequisiteLessonIds: ['lesson-03-02-pot-odds-implied'],
+  content: {
+    blocks: [
+      {
+        type: 'text',
+        body: 'Here is a puzzle. Two players both hold flush draws on the flop. Both have roughly 36% equity. One call makes money over time. The other loses money. Same cards, same equity, opposite outcomes. What is the difference? One player is in position and against a sticky opponent. The other is out of position against someone who will fold when the flush hits. Counting outs is not enough. What matters is how much of your equity you actually capture — and that is what equity realization is about.',
+      },
+      {
+        type: 'callout',
+        variant: 'rule',
+        title: 'Equity vs equity realization',
+        body: '**Equity** is the theoretical percentage of the pot you\'d win if cards ran out with no betting. **Equity realization** is the fraction of that equity you actually capture in practice. Because betting continues and opponents can apply pressure, you almost never realize 100% of your equity. A 50% equity hand that realizes only 70% of that equity is worse than a 45% equity hand that realizes 90%. Realization matters as much as raw equity.',
+      },
+      {
+        type: 'text',
+        body: 'Position is the single biggest factor affecting equity realization. When you\'re **in position** (IP) — acting after your opponent on every street — you can check back when you want to control the pot, call bets when you have good odds, and fold when you don\'t. You have full information before each decision. When you\'re **out of position** (OOP), your opponent can apply pressure at any point: they can check-raise your bet, bet into you when you planned to check, or bet when you wanted to see a free card. OOP, you give up portions of your equity just by having less control over what happens.',
+      },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'Same hand, different realization',
+        body: 'Hero holds J♠ T♠ on a K♥ 8♣ 4♦ board — a gutshot straight draw with two overcards, roughly 20% equity. In position (BTN), hero can call a flop bet, check back a turn if needed, and fire or fold on the river with full information. Their 20% equity might realize at 80–90% efficiency. Out of position (BB), the same hand faces pressure: opponent can bet every street, check-raise hero\'s bets, and deny free cards. That 20% might realize at only 50–60%. Same hand, same equity — completely different value.',
+      },
+      {
+        type: 'text',
+        body: 'Hand texture also drives realization. Some hands are "high realization" hands: they make top pair with good kicker, strong two-pair, or sets — hands that are clearly strong, can comfortably bet for value on multiple streets, and rarely end up in tricky spots. These hands capture most of their equity because you always know what to do. **Low realization** hands are the opposite: bottom pair, weak draws, or middle pair on connected boards — hands where you frequently face tough decisions and often have to give up. High realization hands are worth more than their raw equity suggests; low realization hands are worth less.',
+      },
+      {
+        type: 'callout',
+        variant: 'rule',
+        title: 'High vs low realization hands',
+        body: '**High realization:** Top pair top kicker (easy to value-bet three streets, rarely reverse-implied). Sets (almost always the best hand). Nut flush draw (clear decisions, enormous equity). Strong two pair. | **Medium realization:** Middle pair with good kicker. Open-ended straight draws (good equity but requires careful management). Top pair weak kicker on connected boards. | **Low realization:** Bottom pair (drawing to trips only, hard to navigate). Small pairs OOP (vulnerable to overcards). Gutshot draws with no backup equity (only 4 outs, one shot).',
+      },
+      {
+        type: 'text',
+        body: 'Multiway pots (three or more players) dramatically reduce equity realization for most hands. Even if you have 35% equity in a three-way pot, you face twice the aggression, twice the range of made hands, and half the fold equity of heads-up play. Calling bets in multiway situations requires stronger hands than heads-up because every opponent can improve and apply pressure. **In multiway pots, only hands that can comfortably withstand aggression from multiple directions realize their equity well.** One pair is often not enough.',
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: 'The position discount on equity',
+        body: 'As a rough mental model: when comparing two hands, give yourself a +10 to +15% realization bonus for being in position and a -10 to -15% penalty for being out of position. A hand with 40% equity IP might effectively play like 52%, while the same hand OOP plays like 28%. This is why the same hand — say, 87 suited — is a comfortable call from the BTN but a thin call from the SB. The equity is identical; the realization is not.',
+      },
+      {
+        type: 'text',
+        body: 'The practical takeaway from equity realization is this: **do not just count your outs.** When deciding whether to call a bet or continue in a hand, also ask: "Can I actually get to showdown and win with this hand?" If the answer involves a lot of "it depends on what they do next," you have a low realization hand and should proceed with caution — especially out of position. Conversely, strong made hands in position play three streets efficiently and capture most of their equity.',
+      },
+      {
+        type: 'list',
+        ordered: false,
+        items: [
+          'Equity is theoretical: what percentage of the pot you\'d win if cards ran out with no more betting. Equity realization is what fraction you actually capture in practice.',
+          'Position is the biggest factor in realization. In position you see opponent\'s action before committing chips on every street. Out of position, opponents control the pace and can apply pressure before you act.',
+          '**High realization hands** (sets, TPTK, nut draws) know exactly what to do and capture most of their equity. **Low realization hands** (small pairs OOP, non-nut draws, weak kickers) face tough decisions and bleed equity.',
+          'Multiway pots sharply reduce realization for most hands — more pressure from multiple directions means more forced folds on good equity.',
+          'When evaluating a call, ask two questions: (1) What is my raw equity? (2) Can I actually realize most of it from this position and situation?',
+        ],
+      },
+    ],
+  },
+  drills: [
+    {
+      id: 'drill-04-02-01',
+      conceptTags: ['equity', 'fundamentals'],
+      difficulty: 'beginner',
+      street: 'flop',
+      potType: 'srp',
+      heroPosition: 'SB',
+      heroHand: [
+        { rank: 'J', suit: 'spades' },
+        { rank: 'T', suit: 'spades' },
+      ],
+      stackDepthBB: 97,
+      potSizeBB: 5.5,
+      boardCards: [
+        { rank: 'K', suit: 'clubs' },
+        { rank: '8', suit: 'hearts' },
+        { rank: '4', suit: 'diamonds' },
+      ],
+      actionHistory: 'UTG folds, HJ folds, CO folds, BTN raises 2.5bb, SB calls, BB folds. Flop: K♣ 8♥ 4♦. Action on SB.',
+      options: [
+        { id: 'a', label: 'Bet 4bb' },
+        { id: 'b', label: 'Check' },
+        { id: 'c', label: 'Check-raise any BTN bet' },
+      ],
+      correctOptionId: 'b',
+      acceptableOptionIds: [],
+      explanation: 'JTs has some equity — two overcards to the 8 and 4, a backdoor straight draw — but its realization OOP on K-8-4 is poor. If you bet and BTN raises, you can\'t continue. If you check and BTN bets, you\'re calling with limited equity on a board that favors BTN\'s preflop range (lots of king hands). The check is correct: it preserves the pot size, lets you see a free card if BTN checks back, and avoids building a pot OOP with a hand that has low realization. On the turn, if an overcard hits or you pick up straight equity, you can reassess.',
+    },
+    {
+      id: 'drill-04-02-02',
+      conceptTags: ['equity', 'fundamentals'],
+      difficulty: 'beginner',
+      street: 'flop',
+      potType: 'srp',
+      heroPosition: 'BTN',
+      heroHand: [
+        { rank: 'A', suit: 'spades' },
+        { rank: '9', suit: 'hearts' },
+      ],
+      stackDepthBB: 97,
+      potSizeBB: 5.5,
+      boardCards: [
+        { rank: '9', suit: 'diamonds' },
+        { rank: '7', suit: 'clubs' },
+        { rank: '2', suit: 'spades' },
+      ],
+      actionHistory: 'UTG folds, HJ folds, CO folds, BTN raises 2.5bb, SB folds, BB calls. Flop: 9♦ 7♣ 2♠. BB checks. Action on BTN.',
+      options: [
+        { id: 'a', label: 'Bet 3.5bb' },
+        { id: 'b', label: 'Check back' },
+        { id: 'c', label: 'Bet 7bb (pot-size)' },
+      ],
+      correctOptionId: 'a',
+      acceptableOptionIds: [],
+      explanation: 'A9 flopped top pair on a relatively dry board, and you\'re in position — an ideal high realization spot. Top pair with the ace kicker is comfortably the best hand most of the time. Bet around half pot: it builds the pot with your best hands, charges draws (any 8 or T-J-8 combo), and extracts value from BB\'s worse nines and pair + draw hands. Your realization is high here: in position with top pair, you can comfortably call or fold on later streets with full information. Checking back is too passive and gives draws a free card.',
+    },
+    {
+      id: 'drill-04-02-03',
+      conceptTags: ['equity', 'fundamentals'],
+      difficulty: 'intermediate',
+      street: 'flop',
+      potType: 'srp',
+      heroPosition: 'BB',
+      heroHand: [
+        { rank: '5', suit: 'hearts' },
+        { rank: '5', suit: 'diamonds' },
+      ],
+      stackDepthBB: 95,
+      potSizeBB: 5.5,
+      boardCards: [
+        { rank: 'A', suit: 'spades' },
+        { rank: 'J', suit: 'clubs' },
+        { rank: '5', suit: 'diamonds' },
+      ],
+      actionHistory: 'UTG folds, HJ folds, CO raises 2.5bb, BTN folds, SB folds, BB calls. Flop: A♠ J♣ 5♦. BB checks, CO bets 4bb. Action on BB.',
+      options: [
+        { id: 'a', label: 'Raise to 14bb' },
+        { id: 'b', label: 'Call' },
+        { id: 'c', label: 'Fold' },
+      ],
+      correctOptionId: 'a',
+      acceptableOptionIds: ['b'],
+      explanation: 'Bottom set is a maximum realization hand — you almost always have the best hand, and your equity against any reasonable range is enormous (over 90%). Raising here is ideal: the board (A-J-5) is a dream for CO\'s range — they have AK, AQ, AJ, KQ (oesd), all of which will happily put chips in. If you only call, the turn might bring a K, Q, T, or 9 that completes draws or gives CO two pair and slows them down. Raise now while CO\'s betting range is wide. Calling is acceptable if you want to keep their range wide and trap, but set-over-set is rare — maximize realization by raising.',
+    },
+  ],
+  quiz: [
+    {
+      id: 'quiz-04-02-01',
+      question: 'You have 35% equity with a flush draw, but you\'re out of position in a multiway pot. Why might this hand be less valuable than its 35% equity suggests?',
+      options: [
+        { id: 'a', label: 'Equity realization: OOP in multiway, you face more pressure and can\'t control the pot — your effective equity is much lower' },
+        { id: 'b', label: 'Flush draws are always overvalued — 35% equity is not enough to continue' },
+        { id: 'c', label: 'Multiway pots always mean you should fold draws regardless of equity' },
+        { id: 'd', label: 'There is no difference — 35% equity is 35% equity regardless of position or opponents' },
+      ],
+      correctOptionId: 'a',
+      explanation: 'Equity realization is reduced by being OOP and multiway. Out of position, opponents can bet into you on the turn before you see the river, forcing folds with cards to come. In a multiway pot, multiple opponents can apply pressure and at least one likely has a strong made hand. Your 35% equity might only realize at 50–60% efficiency, meaning your effective advantage is much lower than raw equity suggests. Position and pot structure always modify how much of your equity you actually capture.',
+    },
+    {
+      id: 'quiz-04-02-02',
+      question: 'Which of these hands has the highest equity realization in position (BTN) on a K♦ 8♠ 3♥ board?',
+      options: [
+        { id: 'a', label: 'J♣ T♣ — open-ended straight draw (two-card combo for the straight)' },
+        { id: 'b', label: '6♦ 6♠ — pocket sixes (underpair, no outs to the board)' },
+        { id: 'c', label: 'K♠ Q♣ — top pair with second kicker' },
+        { id: 'd', label: '4♠ 2♠ — gutshot + backdoor flush draw' },
+      ],
+      correctOptionId: 'c',
+      explanation: 'KQ (top pair top kicker) has the highest equity realization here. It\'s a strong, clear hand — you know you\'re ahead of most of villain\'s range, you can bet for value on all three streets comfortably, and your kicker is strong enough that being outdrawn is uncommon. JTs has equity but must dodge two cards; pocket sixes are an underpair that rarely improves; 42s has almost no equity. High realization comes from hands that are clearly strong and easy to play, not just hands with raw percentage equity.',
+    },
+    {
+      id: 'quiz-04-02-03',
+      question: 'What is the key difference between equity and equity realization?',
+      options: [
+        { id: 'a', label: 'Equity applies to the flop only; equity realization applies to all streets' },
+        { id: 'b', label: 'Equity is your theoretical win percentage with no more betting; realization is how much of that you actually capture given real betting, position, and hand texture' },
+        { id: 'c', label: 'They are the same concept — equity realization is just another word for equity' },
+        { id: 'd', label: 'Equity realization only matters in tournament play, not cash games' },
+      ],
+      correctOptionId: 'b',
+      explanation: 'Equity is a pure probability: if no more betting occurred and cards ran out, how often would you win? Equity realization is what fraction of that theoretical equity you actually capture in practice. Position, hand texture, opponent tendencies, and pot structure all reduce or increase how much of your equity translates into actual money. A hand with 40% equity in position might realize 90% of that; the same hand OOP against an aggressive opponent might realize only 50%. Understanding realization explains why position and hand playability matter beyond just counting outs.',
+    },
+  ],
+}

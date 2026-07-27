@@ -1,0 +1,198 @@
+import type { Lesson } from '../../../types'
+
+export const lessonFloat: Lesson = {
+  id: 'lesson-07-01-the-float',
+  trackId: 'track-07',
+  title: 'The Float',
+  estimatedMinutes: 10,
+  conceptTags: ['float'],
+  prerequisiteLessonIds: ['lesson-05-09-multiway-pots'],
+  content: {
+    blocks: [
+      {
+        type: 'text',
+        body: 'You have nothing. The flop is K♠6♦2♣. Your opponent c-bets. You have T♠9♠ — two overcards to the low cards, a backdoor draw, and no pair. Every instinct says fold. But you have something no card gives you: position, and a read that your opponent c-bets every flop and gives up on the turn. You call. Not because of your cards. Because you have a plan. This is the **float** — a call made not for current hand strength, but for the right to act after your opponent on the turn. When they check that turn, you bet. The pot is yours. You won it with information, not cards.',
+      },
+      {
+        type: 'callout',
+        variant: 'rule',
+        title: 'The float in one sentence',
+        body: 'A float is a call of a c-bet, **in position**, made with the plan to bet and take the pot when the preflop aggressor checks the turn. It is not a speculative call hoping to hit — it is a pre-planned bluff delayed by one street.',
+      },
+      {
+        type: 'text',
+        body: 'Why does position make the float work? Because when your opponent checks the turn, they\'ve communicated something valuable: their hand isn\'t strong enough to bet twice. Most c-betters have a "c-bet or give up" range — they fire the flop with a wide range, and when they check the turn, they\'re typically done with the hand or checking a marginal holding. You\'re in position, so you see that check before acting. That check is the green light. You bet, they fold, and you win a pot you had very little claim to on the flop.',
+      },
+      {
+        type: 'text',
+        body: 'The best float candidates have what players call **backdoor equity** — draws that need two cards to complete. A hand like T♠9♠ on a K♥6♣2♦ board has a backdoor flush draw (needs two spades on turn and river) and a backdoor straight draw (needs J+Q, or 8+J, etc.). These aren\'t strong draws by any measure — each is roughly 4–5% to complete — but together they give you "outs" on the turn. More importantly, any turn spade or any T, J, or Q dramatically improves your board coverage and bluffing credibility. If the turn brings J♠, you now have an open-ended straight draw **and** a flush draw, which is a legitimate hand you can continue or barrel with.',
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: 'What makes a good float candidate',
+        body: '**1. Position:** You must be in position (IP) — acting after the c-bettor on every street. **2. Board texture:** Dry boards that won\'t frighten your opponent into check-calling. Boards where blank turns won\'t give villain more confidence. **3. Your hand:** Some backdoor equity is helpful — backdoor draws, potential overcards, or blockers to the nuts. **4. Opponent type:** Your opponent must be capable of checking the turn (i.e., not a maniac who barrels every turn). A player who only bets with strong hands and gives up with air is a prime float target.',
+      },
+      {
+        type: 'text',
+        body: 'The turn is the critical street for the float. When you call the flop c-bet, you\'re buying information about your opponent\'s range at the cost of the call. On the turn, one of three things happens. First, your opponent **checks** — this is what you wanted. You bet and take the pot, regardless of whether you improved. Second, your opponent **bets again** — they have a real hand or a strong draw, and your float has failed. Fold unless you picked up genuine equity on the turn. Third, you **improved** — you hit a draw or landed a pair, and now you can play for value or continue with a credible hand.',
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: 'Floating with pure air in large pots',
+        body: 'If the c-bet is large (more than 60% of pot), the float becomes increasingly expensive. You\'re risking a significant amount hoping that your opponent checks the turn **and** folds to your bet. If they barrel the turn, you\'ve lost two streets of chips with nothing. **Floating with pure air — no draws, no equity, just a plan to bluff — is a costly mistake when pot odds are bad and your opponent is capable of firing two streets.** Float when you have some equity backup. The float is not an excuse to call every c-bet.',
+      },
+      {
+        type: 'text',
+        body: 'The float also has a **credibility component**. When you call a c-bet on the flop, your range now includes all the hands that called — sets, two pairs, strong draws, top pair, and yes, your floats. When your opponent checks the turn and you bet, they have to consider your entire range, including the strong hands. This is what makes the float work as a bluff: you\'re betting into their uncertainty, not into their knowledge. They can\'t know you have nothing, because your range on this board legitimately contains hands that want to bet. Your float bets with authority, not hesitation.',
+      },
+      {
+        type: 'callout',
+        variant: 'example',
+        title: 'Float executed correctly',
+        body: 'CO raises 2.5bb, BTN (hero) calls with T♥9♥. Flop: K♠6♦2♣. CO c-bets 4bb into 6bb. Hero has no pair, no draw — but T♥9♥ has a backdoor straight draw (needs J+Q or 8+J), a backdoor flush draw (needs two hearts), and some equity against CO\'s wide c-betting range. Hero calls. Turn: 4♦. CO checks. Hero bets 8bb. CO folds. The float worked: CO showed weakness, hero\'s range includes enough kings and draws to make the bet believable, and CO folds what was likely air or a weak pair.',
+      },
+      {
+        type: 'text',
+        body: 'Knowing when **not** to float is just as important as knowing how. Do not float out of position — you lose the informational advantage that makes the play work. Do not float calling stations or opponents who barrel three streets regardless of board texture. Do not float when the board is wet and turn cards are likely to improve villain\'s draws (they won\'t check the turn if they picked up equity). And do not float when the pot is so large that a failed float leaves you pot-committed to a hand with minimal equity. The float is a surgical play, not a default response to aggression.',
+      },
+      {
+        type: 'list',
+        ordered: false,
+        items: [
+          'A float is a call with a weak hand made in position, with the pre-planned intention to bet if the opponent checks the turn. It is a delayed bluff — not a call hoping to improve.',
+          'Position is non-negotiable. Without acting last on the turn, you cannot execute the plan. The moment the opponent checks, that check is the green light to bet.',
+          '**Backdoor equity** makes floats more robust. Backdoor flush draws and straight draws (~4–5% each) give you outs if the turn card improves you before you need to bet.',
+          'The float works because your calling range on the flop includes strong hands (sets, two pair) and draws. When you bet the turn after their check, they face your entire range — not just your bluffs.',
+          'Do not float: out of position; calling stations who never check-fold; wet boards where turn cards improve villain\'s draws; pots where a failed float pot-commits you. The float is surgical, not automatic.',
+        ],
+      },
+    ],
+  },
+  drills: [
+    {
+      id: 'drill-07-01-01',
+      conceptTags: ['float'],
+      difficulty: 'beginner',
+      street: 'flop',
+      potType: 'srp',
+      heroPosition: 'BTN',
+      heroHand: [
+        { rank: 'T', suit: 'spades' },
+        { rank: '9', suit: 'spades' },
+      ],
+      stackDepthBB: 100,
+      potSizeBB: 6,
+      boardCards: [
+        { rank: 'K', suit: 'hearts' },
+        { rank: '6', suit: 'clubs' },
+        { rank: '2', suit: 'diamonds' },
+      ],
+      actionHistory: 'UTG folds, HJ folds, CO raises 2.5bb, BTN calls, SB folds, BB folds. Flop: K♥ 6♣ 2♦. CO bets 4bb. Action on BTN.',
+      options: [
+        { id: 'a', label: 'Call (float — plan to bet turn if CO checks)' },
+        { id: 'b', label: 'Fold' },
+        { id: 'c', label: 'Raise to 12bb' },
+      ],
+      correctOptionId: 'a',
+      acceptableOptionIds: [],
+      explanation: 'This is a textbook float spot. T♠9♠ on K♥6♣2♦ has no pair and no made draw, but holds backdoor straight equity (needs J+Q or 8+J on turn+river) and a backdoor flush draw in spades. More importantly, this dry king-high board is exactly where CO will c-bet wide and give up on the turn with air. BTN is in position, the c-bet sizing is reasonable (4bb into 6bb), and any turn jack, queen, ten, nine, eight, or spade significantly improves hero\'s credibility to barrel. Call and execute the plan: if CO checks the turn, bet and take the pot.',
+    },
+    {
+      id: 'drill-07-01-02',
+      conceptTags: ['float'],
+      difficulty: 'intermediate',
+      street: 'turn',
+      potType: 'srp',
+      heroPosition: 'BTN',
+      heroHand: [
+        { rank: 'T', suit: 'spades' },
+        { rank: '9', suit: 'spades' },
+      ],
+      stackDepthBB: 96,
+      potSizeBB: 14,
+      boardCards: [
+        { rank: 'K', suit: 'hearts' },
+        { rank: '6', suit: 'clubs' },
+        { rank: '2', suit: 'diamonds' },
+        { rank: '4', suit: 'spades' },
+      ],
+      actionHistory: 'UTG folds, HJ folds, CO raises 2.5bb, BTN calls, SB folds, BB folds. Flop: K♥ 6♣ 2♦. CO bets 4bb, BTN calls. Turn: 4♠. CO checks. Action on BTN.',
+      options: [
+        { id: 'a', label: 'Bet 9bb (execute the float)' },
+        { id: 'b', label: 'Check back' },
+        { id: 'c', label: 'Bet 20bb (overbet the turn)' },
+      ],
+      correctOptionId: 'a',
+      acceptableOptionIds: [],
+      explanation: 'CO checked the turn — the signal you were waiting for. This is the moment to execute the float. The 4♠ is a blank turn that doesn\'t meaningfully connect with CO\'s range, and the spade picked up a backdoor flush draw for hero. CO\'s check says their range is weak: they c-bet the flop, picked up no equity on the turn, and are giving up. A bet of roughly two-thirds pot (9bb into 14bb) tells a convincing story — you called on the king-high board and now want value. CO folds the majority of their check-turn range. Checking back wastes the entire setup and gives CO a free river, potentially letting them win with any pair.',
+    },
+    {
+      id: 'drill-07-01-03',
+      conceptTags: ['float'],
+      difficulty: 'intermediate',
+      street: 'flop',
+      potType: 'srp',
+      heroPosition: 'BTN',
+      heroHand: [
+        { rank: '7', suit: 'diamonds' },
+        { rank: '6', suit: 'diamonds' },
+      ],
+      stackDepthBB: 100,
+      potSizeBB: 6,
+      boardCards: [
+        { rank: 'A', suit: 'clubs' },
+        { rank: 'J', suit: 'hearts' },
+        { rank: '8', suit: 'hearts' },
+      ],
+      actionHistory: 'UTG folds, HJ folds, CO raises 2.5bb, BTN calls, SB folds, BB folds. Flop: A♣ J♥ 8♥. CO bets 5bb. Action on BTN.',
+      options: [
+        { id: 'a', label: 'Call (float)' },
+        { id: 'b', label: 'Fold' },
+        { id: 'c', label: 'Raise to 14bb' },
+      ],
+      correctOptionId: 'b',
+      acceptableOptionIds: [],
+      explanation: 'This looks like a float spot but it\'s a fold. The A♣J♥8♥ board is semi-wet: there\'s a heart flush draw and the J-8 are connected enough that turn cards like 9, T, Q, K will all give CO legitimate reasons to continue barreling. CO has many value hands here (AK, AQ, AJ, TT+) and a wide range of draws. More critically, 7♦6♦ has no backdoor flush draw (diamonds aren\'t on the board), only a gutshot straight draw to a nine, and weak equity overall. When the board is dynamic and CO has strong incentives to fire the turn, the float fails: CO won\'t check often enough for the plan to work. Fold and wait for a better float opportunity.',
+    },
+  ],
+  quiz: [
+    {
+      id: 'quiz-07-01-01',
+      question: 'What is the primary requirement for a float to work?',
+      options: [
+        { id: 'a', label: 'You must have at least a pair on the flop' },
+        { id: 'b', label: 'You must be in position — acting after your opponent on both the flop and the turn' },
+        { id: 'c', label: 'You must have a flush draw or straight draw' },
+        { id: 'd', label: 'The pot must be small enough that a bluff requires minimal investment' },
+      ],
+      correctOptionId: 'b',
+      explanation: 'Position is the non-negotiable requirement for the float. The float\'s entire mechanism depends on seeing your opponent check the turn before you act. Out of position, you cannot execute this plan — you have to act first on the turn and can never use your opponent\'s check as a signal. Draws are helpful but not required; pairs are irrelevant to the concept. The float is fundamentally a positional play.',
+    },
+    {
+      id: 'quiz-07-01-02',
+      question: 'You float a dry king-high flop with T♣9♣. The turn is a K♦, pairing the board. Your opponent checks. Should you bet?',
+      options: [
+        { id: 'a', label: 'No — a paired board means more kings in their range and they are unlikely to fold' },
+        { id: 'b', label: 'Yes — they checked, so execute the float regardless of the turn card' },
+        { id: 'c', label: 'No — your hand picked up no equity so you should give up' },
+        { id: 'd', label: 'Yes — a paired board actually helps bluffs because opponents can\'t have two pair' },
+      ],
+      correctOptionId: 'b',
+      explanation: 'The turn check is still the key signal. A paired king board actually makes it harder for opponents to have a strong hand — they need a king in their hand to have trips, and few hands contain a king that would also check the turn after betting the flop. Your opponent\'s range of checking the turn is still dominated by weak pairs and missed draws. Execute the float. The check overrides the scary-looking board card.',
+    },
+    {
+      id: 'quiz-07-01-03',
+      question: 'Why is floating with pure air dangerous when the c-bet is very large (e.g., pot-sized)?',
+      options: [
+        { id: 'a', label: 'Large c-bets always indicate a monster hand, so you should always fold' },
+        { id: 'b', label: 'A large call costs more, and if your opponent fires the turn again you\'ve lost significant chips with no equity — the pot odds on the float are too poor' },
+        { id: 'c', label: 'Large bets make it impossible to bluff on the turn' },
+        { id: 'd', label: 'Pot-sized bets only happen on wet boards where floats never work' },
+      ],
+      correctOptionId: 'b',
+      explanation: 'A large c-bet call is expensive, and the float only profits when your opponent checks the turn. If they fire a second barrel — which they are more likely to do with a large c-bet, as it often indicates a real hand — you\'ve invested a big portion of your stack with nothing. Floating works when the call is modest, fold equity on the turn is high, and you have some equity backup. Pure air floats against large bets are a reliable way to lose significant chips.',
+    },
+  ],
+}
